@@ -1,0 +1,129 @@
+.connection-status {
+  background: rgba(15, 15, 20, 0.95);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  width: 280px;
+  font-size: 0.875rem;
+  backdrop-filter: blur(10px);
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.status-label {
+  font-weight: 600;
+  color: #fff;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+
+.status-item .label {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.status-item .value {
+  color: #fff;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.session-id {
+  background: rgba(139, 92, 246, 0.2);
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.quality-indicator {
+  font-weight: 600;
+}
+
+.status-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 0.75rem 0;
+}
+
+.quality-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.quality-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quality-header .label {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.auto-button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.auto-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.auto-button.active {
+  background: rgba(139, 92, 246, 0.3);
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #8b5cf6;
+}
+
+.quality-select {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 0.5rem;
+  color: #fff;
+  font-size: 0.875rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.quality-select:focus {
+  border-color: rgba(139, 92, 246, 0.5);
+}
+
+.quality-select option {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.auto-status {
+  color: rgba(255, 255, 255, 0.5);
+  font-style: italic;
+}
